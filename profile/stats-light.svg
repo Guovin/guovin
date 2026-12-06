@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Govin's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 26750, Total Commits  (last year) : 391, Total PRs: 480, Total PRs Reviewed: 0, Total Issues: 31, Total Discussions Answered: 90, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 26763, Total Commits  (last year) : 391, Total PRs: 480, Total PRs Reviewed: 0, Total Issues: 31, Total Discussions Answered: 90, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 44.45384446359852;
+        stroke-dashoffset: 44.45376868409436;
       }
     }
   
